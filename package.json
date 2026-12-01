@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "喵喵表格",
+=======
+  "name": "<插件名称>",
+>>>>>>> 59626e8656deea76dede64f631a3f497ba89f437
   "version": "1.0.0",
   "scripts": {
     "build": "vite build",
@@ -22,7 +26,11 @@
     "@types/showdown": "^2.0.6",
     "@types/toastr": "^2.1.44",
     "@typescript-eslint/parser": "^8.74.0",
+<<<<<<< HEAD
     "@vitejs/plugin-vue": "^6.1.0",
+=======
+    "@vitejs/plugin-vue": "^6.0.11",
+>>>>>>> 59626e8656deea76dede64f631a3f497ba89f437
     "autoprefixer": "^10.7.1",
     "css-loader": "^7.1.5",
     "eslint": "^9.39.5",
