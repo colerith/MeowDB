@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "喵喵表格",
+=======
+  "name": "<插件名称>",
+>>>>>>> 174b813b07201bc2884f980f4feeb279f65590df
   "version": "1.0.0",
   "scripts": {
     "build": "vite build",
